@@ -727,3 +727,5 @@ is_score = is_metric.compute()
 
 print("FID:", fid_score)
 print("Inception Score:", is_score)
+
+print(sum(p.numel() for p in model.parameters()) / 1e6, "M params")
